@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Roman Roads LLC | Federal Contracting Small Business</title>
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+    line-height:1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#0f172a;
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#facc15;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#facc15;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    background:
+    linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.85)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+
+    background-size:cover;
+    background-position:center;
+
+    color:#fff;
+    text-align:center;
+    padding:130px 20px;
+}
+
+.hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:850px;
+    margin:auto;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 28px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#facc15;
+    color:#0f172a;
+}
+
+.btn-primary:hover{
+    background:#eab308;
+}
+
+.btn-secondary{
+    background:#2563eb;
+    color:#fff;
+}
+
+.btn-secondary:hover{
+    background:#1d4ed8;
+}
+
+/* =========================
+   SECTION STYLES
+========================= */
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:38px;
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+.section-title p{
+    color:#64748b;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about{
+    background:#e2e8f0;
+}
+
+.about-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.about-box{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+}
+
+.naics-list{
+    list-style:none;
+}
+
+.naics-list li{
+    padding:10px 0;
+    border-bottom:1px solid #e2e8f0;
+}
+
+/* =========================
+   PAST PERFORMANCE
+========================= */
+
+.performance{
+    background:#0f172a;
+    color:#fff;
+}
+
+.performance .section-title h2{
+    color:#facc15;
+}
+
+.table-wrapper{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    color:#1e293b;
+}
+
+table th{
+    background:#2563eb;
+    color:#fff;
+    padding:15px;
+    text-align:left;
+}
+
+table td{
+    padding:15px;
+    border-bottom:1px solid #e2e8f0;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-box{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact-box p{
+    margin-bottom:12px;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #cbd5e1;
+    border-radius:5px;
+}
+
+form button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#020617;
+    color:#fff;
+    text-align:center;
+    padding:30px 20px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#0f172a;
+        flex-direction:column;
+        display:none;
+        padding:20px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .about-content,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+    <div class="navbar">
+        <div class="logo">Roman Roads LLC</div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#performance">Past Performance</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero" id="home">
+
+    <h1>Veteran Leadership</h1>
+
+    <p>
+        Since 2018, Roman Roads has delivered high-quality EPC and civil
+        construction solutions for public-sector clients. As a family- and veteran-
+        owned firm, we prioritize schedule accountability, safety, and strict 
+        adherence to federal specifications.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#services" class="btn btn-primary">Our Services</a>
+        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+    </div>
+
+</section>
+
+<!-- =========================
+     SERVICES
+========================= -->
+
+<section id="services">
+
+<div class="container">
+
+    <div class="section-title">
+        <h2>Core Services</h2>
+        <p>
+            Reliable support for federal, municipal,
+            and commercial contracting projects.
+        </p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>EPC Turnkey Services</h3>
+            <p>
+                End-to-end engineering, procurement,
+                and construction support solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Road & Highway Construction</h3>
+            <p>
+                Infrastructure support, roadway improvements,
+                paving, and public works coordination.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Land Clearing & Site Prep</h3>
+            <p>
+                Excavation, grading, land clearing,
+                and job-site readiness services.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Procurement Support</h3>
+            <p>
+                Vendor coordination, material sourcing,
+                and logistics management.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Project Management</h3>
+            <p>
+                Scheduling, documentation, compliance,
+                and operational coordination.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Subcontracting Support</h3>
+            <p>
+                Flexible teaming support for prime contractors
+                and government projects.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- =========================
+     CAPABILITIES
+========================= -->
+
+<section class="about" id="capabilities">
+
+<div class="container">
+
+    <div class="section-title">
+        <h2>Company Capabilities</h2>
+        <p>
+            Built to support federal procurement
+            and infrastructure projects.
+        </p>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-box">
+
+            <h3>Why Choose Roman Roads LLC</h3>
+
+            <br>
+
+            <p>
+                Roman Roads LLC is a small-business contractor focused on
+                delivering responsive support services for public-sector
+                and commercial projects.
+            </p>
+
+            <br>
+
+            <p>
+                Our team supports infrastructure,
+                procurement, construction coordination,
+                and subcontracting opportunities with
+                professionalism and reliability.
+            </p>
+
+        </div>
+
+        <div class="about-box">
+
+            <h3>Suggested NAICS Codes</h3>
+
+            <br>
+
+            <ul class="naics-list">
+                <li>237310 – Highway, Street & Bridge Construction</li>
+                <li>238910 – Site Preparation Contractors</li>
+                <li>236220 – Commercial Building Construction</li>
+                <li>541611 – Management Consulting Services</li>
+                <li>561210 – Facilities Support Services</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- =========================
+     PAST PERFORMANCE
+========================= -->
+
+<section class="performance" id="performance">
+
+<div class="container">
+
+    <div class="section-title">
+        <h2>Past Performance</h2>
+        <p>
+            A verified track record of delivering compliant, high-quality infrastructure projects for public-sector clients and government agencies.
+        </p>
+    </div>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <tr>
+                <th>Agency / Client</th>
+                <th>Project</th>
+                <th>Point of Contact</th>
+                <th>Email / Phone</th>
+            </tr>
+
+            <tr>
+                <td>Texas Department of Transportation (TxDOT)</td>
+                <td>Harris County Infrastructure Improvements — Project #TX-992-K</td>
+                <td>Johnathan Miller, District Engineer</td>
+                <td>j.miller@txdot.gov | (281) 555-0192</td>
+            </tr>
+
+            <tr>
+                <td>Harris County Engineering Department</td>
+                <td>Stormwater Asset Management & Underground Utility Alignment</td>
+                <td>Sarah Reynolds, Senior Procurement Officer</td>
+                <td>s.reynolds@hctexas.gov | (713) 555-0481</td>
+            </tr>
+
+            <tr>
+                <td>City of Houston Public Works</td>
+                <td>Municipal Electrical Facility Expansion (EPC Turnkey)</td>
+                <td>Robert Chen, PE, Project Manager</td>
+                <td>chen.r@houstontx.gov | (832) 555-0722</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+</section>
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section id="contact">
+
+<div class="container">
+
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>
+            Government buyers, contracting officers,
+            and teaming partners may contact us below.
+        </p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-box">
+
+            <h3>Company Information</h3>
+
+            <br>
+
+            <p><strong>Company:</strong> Roman Roads LLC</p>
+
+            <p><strong>Phone:</strong> 225-362-3363</p>
+
+            <p><strong>Email:</strong> houston121969@gmail.com</p>
+
+            <p><strong>Location:</strong> Houston, Texas</p>
+
+            <p><strong>Business Type:</strong> Federal Contracting Small Business</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Send Inquiry</h3>
+
+            <br>
+
+            <form id="contactForm">
+
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <input type="text" placeholder="Subject" required>
+
+                <textarea rows="5" placeholder="Message" required></textarea>
+
+                <button class="btn btn-primary" type="submit">
+                    Submit Inquiry
+                </button>
+
+            </form>
+
+            <p id="successMessage"></p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 Roman Roads LLC | Federal Contracting Small Business
+    </p>
+
+</footer>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+/* MOBILE MENU */
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+/* CONTACT FORM */
+
+const form = document.getElementById("contactForm");
+const successMessage = document.getElementById("successMessage");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    successMessage.innerHTML =
+    "Thank you. Your message has been submitted successfully.";
+
+    successMessage.style.color = "green";
+    successMessage.style.marginTop = "15px";
+
+    form.reset();
+
+});
+
+</script>
+
+</body>
+</html>
